@@ -139,17 +139,21 @@
           period: "July 2026 – Present",
           badge: "Active Technical Training",
           bullets: [
-            "Completed hands-on training in Python programming, object-oriented programming and data analysis using Pandas, NumPy and Matplotlib."
-            "Practised data cleaning and preparation, including handling missing values, removing duplicates, encoding categorical data, merging datasets and creating pivot tables."
-            "Built supervised and unsupervised machine learning models using scikit-learn:"
-            "Linear, Ridge and Lasso Regression"
-            "Decision Tree, Random Forest, KNN, Naive Bayes and SVM"
-            "K-Means and Hierarchical Clustering, and PCA"
-            "Developed an NLP-based spam message classifier using text preprocessing and feature extraction."
-            "Built deep learning models with TensorFlow/Keras, including an Artificial Neural Network (ANN) for student performance prediction and a Convolutional Neural Network (CNN) for CIFAR-10 image classification."
+            "Completed hands-on training in Python programming, object-oriented programming and data analysis using Pandas, NumPy and Matplotlib.",
+            "Practised data cleaning and preparation, including handling missing values, removing duplicates, encoding categorical data, merging datasets and creating pivot tables.",
+            {
+              text: "Built supervised and unsupervised machine learning models using scikit-learn:",
+              subBullets: [
+                "Linear, Ridge and Lasso Regression",
+                "Decision Tree, Random Forest, KNN, Naive Bayes and SVM",
+                "K-Means and Hierarchical Clustering, and PCA"
+              ]
+            },
+            "Developed an NLP-based spam message classifier using text preprocessing and feature extraction.",
+            "Built deep learning models with TensorFlow/Keras, including an Artificial Neural Network (ANN) for student performance prediction and a Convolutional Neural Network (CNN) for CIFAR-10 image classification.",
             "Developed a Student Management System web application using Django, with URL routing, views, HTML templates, Django Template Language, static files and Bootstrap."
-            "Tools & Technologies: Python, Pandas, NumPy, Matplotlib, Scikit-learn, TensorFlow, Keras, Django, HTML, CSS, Bootstrap, Jupyter Notebook, VS Code"          ],
-          stack: ["Python", "Django", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Machine Learning"]
+          ],
+          stack: ["Python", "Pandas", "NumPy", "Matplotlib", "Scikit-learn", "TensorFlow", "Keras", "Django", "HTML", "CSS", "Bootstrap", "Jupyter Notebook", "VS Code"]
         }
       ],
       projects: [
@@ -214,8 +218,8 @@
       ],
       skillGroups: [
         {
-          category: "Programming & Backend",
-          skills: ["Python", "SQL", "FastAPI", "Django", "REST APIs", "API Integration", "JSON", "Streamlit"]
+          category: "Programming & Web Development",
+          skills: ["Python", "SQL", "FastAPI", "Django", "REST APIs", "API Integration", "JSON", "Streamlit", "HTML", "CSS", "Bootstrap"]
         },
         {
           category: "Data Engineering & Databases",
@@ -223,11 +227,11 @@
         },
         {
           category: "AI, ML & Deep Learning",
-          skills: ["RAG", "Generative AI", "LLMs", "Vector Embeddings", "Sentence-Transformers", "Mistral API", "OpenAI API", "TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "DenseNet-121", "ResNet-50"]
+          skills: ["RAG", "Generative AI", "LLMs", "NLP", "Vector Embeddings", "Sentence-Transformers", "Mistral API", "OpenAI API", "TensorFlow", "Keras", "PyTorch", "Scikit-learn", "OpenCV", "DenseNet-121", "ResNet-50"]
         },
         {
-          category: "DevOps, BI & Automation",
-          skills: ["Git", "GitHub", "Docker", "AWS S3", "Power BI", "Tableau", "Advanced Excel", "Power Automate", "Power Apps", "SharePoint", "Matplotlib", "Seaborn"]
+          category: "DevOps, BI & Tools",
+          skills: ["Git", "GitHub", "Docker", "AWS S3", "Power BI", "Tableau", "Advanced Excel", "Power Automate", "Power Apps", "SharePoint", "Matplotlib", "Seaborn", "Jupyter Notebook", "VS Code"]
         }
       ],
       education: {
@@ -534,6 +538,21 @@
         </div>
       `).join('');
 
+      // Render Bullet Item (supports plain string or { text, subBullets })
+      const renderBullet = (b) => {
+        if (typeof b === 'string') {
+          return `<li>${b}</li>`;
+        }
+        return `
+          <li>
+            <span>${b.text}</span>
+            <ul class="mt-1.5 space-y-1 list-[circle] pl-5 text-slate-600">
+              ${b.subBullets.map(sb => `<li>${sb}</li>`).join('')}
+            </ul>
+          </li>
+        `;
+      };
+
       // Render Experience & Training Helper
       const renderRoleCard = (item) => `
         <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm">
@@ -548,7 +567,7 @@
             <span class="font-mono text-xs font-semibold text-slate-600 bg-slate-100 px-3 py-1.5 rounded-lg self-start sm:self-auto">${item.period}</span>
           </div>
           <ul class="mt-4 space-y-2.5 text-sm text-slate-700 leading-relaxed list-disc pl-5">
-            ${item.bullets.map(b => `<li>${b}</li>`).join('')}
+            ${item.bullets.map(renderBullet).join('')}
           </ul>
           <div class="mt-5 flex flex-wrap gap-1.5">
             ${item.stack.map(tech => `<span class="text-xs font-mono px-2.5 py-1 rounded-md bg-slate-100 text-slate-700">${tech}</span>`).join('')}
