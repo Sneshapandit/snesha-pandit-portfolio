@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snesha Pradip Pandit | AI Software & Data Automation Engineer</title>
+  <meta name="description" content="Portfolio of Snesha Pradip Pandit — AI Software & Data Automation Engineer specializing in Python, RAG pipelines, Vector Search, ETL/ELT, and Business Intelligence." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            porcelain: '#FAFAFA',
+            ink: '#0F172A',
+            cobalt: {
+              50: '#EFF6FF',
+              100: '#DBEAFE',
+              200: '#BFDBFE',
+              500: '#3B82F6',
+              600: '#2563EB',
+              700: '#1D4ED8',
+              800: '#1E40AF',
+              900: '#1E3A8A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #0F172A;
+    }
+    .subtle-grid {
+      background-image: radial-gradient(#CBD5E1 0.75px, transparent 0.75px);
+      background-size: 24px 24px;
+    }
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F1F5F9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1D4ED8;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #1E3A8A;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-cobalt-100 selection:text-cobalt-900">
+
+  <!-- CENTRALIZED PORTFOLIO DATA (Edit here anytime to update projects, experience, or skills) -->
+  <script>
+    const PORTFOLIO_DATA = {
+      profile: {
+        name: "Snesha Pradip Pandit",
+        shortName: "Snesha Pandit",
+        roleTitle: "AI Software & Data Automation Engineer",
+        tagline: "Building production RAG architectures, scalable Python ETL pipelines, and automated business intelligence systems.",
+        summary: "AI & Data Science Engineer (B.E., CGPA 9.01/10) experienced in turning unstructured legal documents and multi-million-row operational datasets into reliable, query-ready intelligence. Engineered semantic search across 13,000–20,000+ legal PDFs with 94%+ retrieval relevance, analyzed 5.81M+ U.S. DOT flight records, and published deep learning medical imaging research.",
+        location: "Nashik, Maharashtra, India",
+        phone: "+91 9511799779",
+        email: "sneshap15672@gmail.com",
+        github: "https://github.com/Sneshapandit",
+        linkedin: "https://www.linkedin.com/in/sneshapandit"
+      },
+      kpis: [
+        {
+          metric: "20,000+",
+          label: "Legal PDFs Indexed",
+          detail: "Automated Python ETL, metadata extraction & batched pgvector ingestion"
+        },
+        {
+          metric: "94%+",
+          label: "Retrieval Relevance",
+          detail: "Mistral 1024-dim & sentence-transformer embeddings with query routing"
+        },
+        {
+          metric: "5.81M+",
+          label: "Flight Records Analyzed",
+          detail: "End-to-end U.S. DOT data audit, SQLite/Parquet store & Power BI scorecard"
+        },
+        {
+          metric: "9.01 / 10",
+          label: "B.E. AI & Data Science",
+          detail: "K.K. Wagh Institute of Engineering Education & Research + Published Research"
+        }
+      ],
+      experience: [
+        {
+          role: "AI & Data Engineering Intern",
+          organization: "Lexabari",
+          location: "Mumbai, India",
+          period: "Sept 2025 – March 2026",
+          badge: "Internship",
+          bullets: [
+            "Designed and maintained automated Python ETL pipelines to ingest, clean, validate, and structure 13,000+ unstructured legal PDFs (scaling across 20,000+ documents) into ML/AI-ready retrieval datasets.",
+            "Integrated Mistral 1024-dimensional and sentence-transformer embeddings with Supabase PostgreSQL/pgvector and OpenAI/Mistral APIs, achieving 94%+ retrieval relevance accuracy.",
+            "Engineered structure-aware document chunking across sections, clauses, chapters, and page boundaries with batched vector upserts, resolving ingestion bottlenecks and reducing processing latency.",
+            "Automated structured metadata extraction (jurisdiction, judges, parties, case type, sections, and page-level references) with schema validation, query routing, fallback guardrails, and performance monitoring."
+          ],
+          stack: ["Python", "SQL", "Supabase (pgvector)", "Mistral API", "OpenAI API", "Sentence-Transformers", "RAG", "ETL Pipelines"]
+        },
+        {
+          role: "Power Platform Development Trainee",
+          organization: "WePlus Consultancy",
+          location: "India",
+          period: "May 2025 – Aug 2025",
+          badge: "Traineeship",
+          bullets: [
+            "Automated manual business workflows and task tracking using Power Automate flows and Power Apps, integrating SharePoint data and standardizing team operations.",
+            "Built automated Power BI reporting dashboards that compiled raw operational data into real-time KPI reports for stakeholders.",
+            "Collaborated directly with stakeholders to gather requirements, maintain SharePoint data integrity, and deliver scalable low-code solutions."
+          ],
+          stack: ["Power BI", "Power Automate", "Power Apps", "SharePoint", "KPI Reporting"]
+        }
+      ],
+      training: [
+        {
+          role: "AI & Data Science Trainee",
+          organization: "Codenera",
+          location: "India",
+          period: "July 2026 – Present",
+          badge: "Active Technical Training",
+          bullets: [
+            "Developing full-stack web applications and backend workflows using Python and Django (URL routing, views, templates, ORM models, and database integration) through hands-on engineering assignments.",
+            "Building end-to-end supervised and unsupervised ML pipelines (regression, classification, clustering) with exploratory data analysis and feature engineering using Scikit-learn, Pandas, NumPy, and Matplotlib."
+          ],
+          stack: ["Python", "Django", "Scikit-learn", "Pandas", "NumPy", "Matplotlib", "Machine Learning"]
+        }
+      ],
+      projects: [
+        {
+          title: "Production Legal Document RAG & Semantic Search Platform",
+          subtitle: "Enterprise Retrieval & Metadata Pipeline • Lexabari",
+          description: "End-to-end legal document ingestion and semantic search architecture processing 13,000–20,000+ legal PDFs with structure-aware chunking, automated schema-validated metadata extraction, and citation-ready query routing.",
+          highlights: [
+            "94%+ semantic retrieval relevance across complex legal clauses and judgments",
+            "Eliminated manual document tagging via automated jurisdiction, judge, and party extraction"
+          ],
+          stack: ["Python", "Mistral API", "OpenAI API", "Supabase (pgvector)", "SQL", "Sentence-Transformers"],
+          github: "https://github.com/Sneshapandit",
+          featured: true
+        },
+        {
+          title: "Airline Passenger & Flight Delay Analysis (5.8M+ Flights)",
+          subtitle: "End-to-End Data Engineering & BI Pipeline • U.S. DOT Dataset",
+          description: "Audited and processed 5,819,079 U.S. DOT flight records, validating 486,165 airport IDs, exporting optimized Apache Parquet and SQLite databases, and delivering a 3-page interactive Power BI reliability scorecard.",
+          highlights: [
+            "Uncovered 81.39% on-time arrival rate and 1.54% cancellation rate across carriers",
+            "Generated 10 statistical visualizations, SQL analytics suite, and executive PDF insights report"
+          ],
+          stack: ["Python", "Pandas", "NumPy", "SQL", "SQLite", "Apache Parquet", "Seaborn", "Power BI"],
+          github: "https://github.com/Sneshapandit/airline-delay-analysis",
+          featured: true
+        },
+        {
+          title: "Chest X-Ray Lung Disease Classifier (Published Research)",
+          subtitle: "Medical Computer Vision & Transfer Learning",
+          description: "Reproducible medical imaging preprocessing, exploratory data analysis, training, and benchmarking pipeline fine-tuning DenseNet-121 and ResNet-50 convolutional neural networks for multi-class thoracic pathology detection.",
+          highlights: [
+            "Achieved 90% multi-class classification accuracy across thoracic disease categories",
+            "Published research paper: 'Next-Generation Diagnosis: Using AI for Early Lung Disease Detection'"
+          ],
+          stack: ["Python", "TensorFlow", "PyTorch", "DenseNet-121", "ResNet-50", "OpenCV"],
+          github: "https://github.com/Sneshapandit",
+          featured: false
+        },
+        {
+          title: "Ola Ride Analytics & Operational KPI Dashboard",
+          subtitle: "Business Intelligence & Demand Bottleneck Analysis",
+          description: "Analyzed ride booking, revenue, and cancellation patterns across structured operational datasets, building interactive BI dashboards and executive KPI reports to pinpoint peak-hour service bottlenecks.",
+          highlights: [
+            "Interactive drill-down reporting across cancellation reasons, vehicle categories, and revenue trends"
+          ],
+          stack: ["SQL", "Power BI", "Tableau", "Advanced Excel"],
+          github: "https://github.com/Sneshapandit",
+          featured: false
+        },
+        {
+          title: "Handwritten Digit Classification Pipeline",
+          subtitle: "Supervised Machine Learning & Error Analysis",
+          description: "Built and evaluated a multi-class Logistic Regression classification pipeline on 8x8 digit image datasets with stratified train/test splitting, accuracy benchmarking, and confusion/error visualization.",
+          highlights: [
+            "Complete scikit-learn preprocessing, model evaluation, and prediction error diagnostics"
+          ],
+          stack: ["Python", "Scikit-learn", "NumPy", "Matplotlib"],
+          github: "https://github.com/Sneshapandit",
+          featured: false
+        }
+      ],
+      skillGroups: [
+        {
+          category: "Programming & Backend",
+          skills: ["Python", "SQL", "FastAPI", "Django", "REST APIs", "API Integration", "JSON", "Streamlit"]
+        },
+        {
+          category: "Data Engineering & Databases",
+          skills: ["ETL/ELT Pipelines", "Data Validation", "Metadata Extraction", "Structure-Aware Chunking", "Apache Parquet", "PySpark", "Databricks", "Medallion Architecture", "PostgreSQL", "MySQL", "SQLite", "Supabase (pgvector)", "Pinecone", "FAISS", "Pandas", "NumPy"]
+        },
+        {
+          category: "AI, ML & Deep Learning",
+          skills: ["RAG", "Generative AI", "LLMs", "Vector Embeddings", "Sentence-Transformers", "Mistral API", "OpenAI API", "TensorFlow", "PyTorch", "Scikit-learn", "OpenCV", "DenseNet-121", "ResNet-50"]
+        },
+        {
+          category: "DevOps, BI & Automation",
+          skills: ["Git", "GitHub", "Docker", "AWS S3", "Power BI", "Tableau", "Advanced Excel", "Power Automate", "Power Apps", "SharePoint", "Matplotlib", "Seaborn"]
+        }
+      ],
+      education: {
+        degree: "Bachelor of Engineering (B.E.) in Artificial Intelligence and Data Science",
+        institution: "K.K. Wagh Institute of Engineering Education & Research, Nashik",
+        period: "Dec 2021 – June 2025",
+        cgpa: "9.01 / 10"
+      },
+      publication: {
+        title: "Next-Generation Diagnosis: Using AI for Early Lung Disease Detection",
+        detail: "Applied DenseNet-121 and ResNet-50 convolutional neural networks for early-stage thoracic disease classification, achieving 90% accuracy."
+      },
+      certifications: [
+        "Google Data Analytics Professional Certificate (Google)",
+        "Amazon Machine Learning Summer School (Amazon)",
+        "Advanced SQL (LinkedIn Learning)",
+        "PyTorch Essential Training: Deep Learning",
+        "The Data Analyst Certificate",
+        "Data Visualizations Using Power BI"
+      ]
+    };
+  </script>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="font-display font-extrabold text-lg tracking-tight text-slate-900 flex items-center gap-2">
+        <span class="w-2.5 h-2.5 rounded-full bg-cobalt-700"></span>
+        <span>Snesha Pandit</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+        <a href="#architecture" class="hover:text-cobalt-700 transition-colors">Architecture</a>
+        <a href="#experience" class="hover:text-cobalt-700 transition-colors">Experience</a>
+        <a href="#projects" class="hover:text-cobalt-700 transition-colors">Projects</a>
+        <a href="#skills" class="hover:text-cobalt-700 transition-colors">Skills</a>
+        <a href="#credentials" class="hover:text-cobalt-700 transition-colors">Education</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="https://github.com/Sneshapandit" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-cobalt-700 p-2 rounded-lg hover:bg-cobalt-50 transition-colors" aria-label="GitHub">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/sneshapandit" target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-cobalt-700 p-2 rounded-lg hover:bg-cobalt-50 transition-colors" aria-label="LinkedIn">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <a href="mailto:sneshap15672@gmail.com" class="inline-flex items-center gap-1.5 bg-cobalt-700 hover:bg-cobalt-600 text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-sm transition-colors">
+          Contact
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="subtle-grid border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-16 sm:pt-20 sm:pb-20">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cobalt-50 border border-cobalt-200 text-cobalt-800 text-xs font-mono font-medium mb-6">
+        <span class="w-2 h-2 rounded-full bg-cobalt-600 animate-pulse"></span>
+        <span>Open to AI Engineer, Data Engineer &amp; Python Automation Roles</span>
+      </div>
+
+      <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[52px] tracking-tight text-slate-900 leading-[1.12] max-w-4xl">
+        Snesha Pradip Pandit
+        <span class="block text-cobalt-700 mt-2 text-2xl sm:text-4xl font-bold">AI Software &amp; Data Automation Engineer</span>
+      </h1>
+
+      <p id="hero-summary" class="mt-6 text-base sm:text-lg text-slate-600 max-w-3xl leading-relaxed"></p>
+
+      <div class="mt-8 flex flex-wrap items-center gap-3.5">
+        <a href="#projects" class="inline-flex items-center gap-2 bg-cobalt-700 hover:bg-cobalt-600 text-white font-semibold text-sm px-5 py-3 rounded-xl shadow-sm transition-all">
+          Explore Featured Projects
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
+        </a>
+        <a href="https://github.com/Sneshapandit" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm px-5 py-3 rounded-xl border border-slate-300 shadow-sm transition-all">
+          GitHub (@Sneshapandit)
+        </a>
+        <a href="https://www.linkedin.com/in/sneshapandit" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-cobalt-50 text-cobalt-800 font-semibold text-sm px-5 py-3 rounded-xl border border-cobalt-200 shadow-sm transition-all">
+          LinkedIn Profile
+        </a>
+      </div>
+
+      <!-- 4-Card KPI Strip -->
+      <div id="kpi-grid" class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    </div>
+  </section>
+
+  <!-- System Architecture Spotlight (7-Stage RAG & Metadata Pipeline) -->
+  <section id="architecture" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-b border-slate-200/80">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+      <div>
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Production System Architecture</p>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-1">7-Stage Legal RAG &amp; Metadata Ingestion Pipeline</h2>
+      </div>
+      <span class="inline-flex items-center gap-1.5 text-xs font-mono font-medium bg-cobalt-50 text-cobalt-800 border border-cobalt-200 px-3 py-1.5 rounded-lg self-start md:self-auto">
+        Lexabari Production Pipeline &bull; 94%+ Relevance
+      </span>
+    </div>
+
+    <div class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-8 shadow-sm overflow-x-auto">
+      <svg viewBox="0 0 1060 250" class="w-full min-w-[820px] h-auto" role="img" aria-label="7-Stage Production Legal RAG and Metadata Ingestion Architecture">
+        <defs>
+          <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+            <path d="M 0 1 L 10 5 L 0 9 z" fill="#1D4ED8" />
+          </marker>
+        </defs>
+
+        <!-- Row 1: Stages 1 to 4 -->
+        <!-- Stage 1 -->
+        <rect x="10" y="18" width="225" height="82" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+        <text x="24" y="40" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4ED8">01 / INGESTION</text>
+        <text x="24" y="60" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#0F172A">13K–20K+ Legal PDFs</text>
+        <text x="24" y="78" font-family="Inter, sans-serif" font-size="11" fill="#475569">Raw judgments &amp; statutes</text>
+
+        <line x1="235" y1="59" x2="275" y2="59" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+        <!-- Stage 2 -->
+        <rect x="281" y="18" width="225" height="82" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+        <text x="295" y="40" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4ED8">02 / PYTHON ETL</text>
+        <text x="295" y="60" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Cleaning &amp; Normalization</text>
+        <text x="295" y="78" font-family="Inter, sans-serif" font-size="11" fill="#475569">OCR cleanup &amp; schema checks</text>
+
+        <line x1="506" y1="59" x2="546" y2="59" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+        <!-- Stage 3 -->
+        <rect x="552" y="18" width="225" height="82" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+        <text x="566" y="40" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4ED8">03 / CHUNKING</text>
+        <text x="566" y="60" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Structure-Aware Splits</text>
+        <text x="566" y="78" font-family="Inter, sans-serif" font-size="11" fill="#475569">Sections, clauses &amp; page bounds</text>
+
+        <line x1="777" y1="59" x2="817" y2="59" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+        <!-- Stage 4 -->
+        <rect x="823" y="18" width="225" height="82" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+        <text x="837" y="40" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4ED8">04 / METADATA</text>
+        <text x="837" y="60" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Automated Tagging</text>
+        <text x="837" y="78" font-family="Inter, sans-serif" font-size="11" fill="#475569">Jurisdiction, judges &amp; parties</text>
+
+        <!-- Connector from Stage 4 down to Row 2 -->
+        <path d="M 935 100 L 935 124 L 122 124 L 122 142" fill="none" stroke="#1D4ED8" stroke-width="1.8" stroke-dasharray="4 3" marker-end="url(#arrowBlue)"/>
+
+        <!-- Row 2: Stages 5 to 7 -->
+        <!-- Stage 5 -->
+        <rect x="10" y="148" width="315" height="84" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+        <text x="24" y="170" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4ED8">05 / VECTOR EMBEDDINGS</text>
+        <text x="24" y="190" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Mistral 1024-dim &amp; Transformers</text>
+        <text x="24" y="208" font-family="Inter, sans-serif" font-size="11" fill="#475569">Dense semantic representations per clause</text>
+
+        <line x1="325" y1="190" x2="365" y2="190" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+        <!-- Stage 6 -->
+        <rect x="371" y="148" width="315" height="84" rx="12" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1.5"/>
+        <text x="385" y="170" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#1D4ED8">06 / VECTOR STORAGE</text>
+        <text x="385" y="190" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Supabase PostgreSQL + pgvector</text>
+        <text x="385" y="208" font-family="Inter, sans-serif" font-size="11" fill="#475569">Batched upserts &amp; hybrid metadata filtering</text>
+
+        <line x1="686" y1="190" x2="726" y2="190" stroke="#1D4ED8" stroke-width="1.8" marker-end="url(#arrowBlue)"/>
+
+        <!-- Stage 7 -->
+        <rect x="732" y="148" width="316" height="84" rx="12" fill="#1E3A8A" stroke="#1D4ED8" stroke-width="1.5"/>
+        <text x="746" y="170" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600" fill="#93C5FD">07 / RETRIEVAL &amp; GUARDRAILS</text>
+        <text x="746" y="190" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Citation-Ready RAG (94%+)</text>
+        <text x="746" y="208" font-family="Inter, sans-serif" font-size="11" fill="#DBEAFE">Query routing, fallbacks &amp; latency telemetry</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Experience & Professional Training -->
+  <section id="experience" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-b border-slate-200/80">
+    <div class="mb-10">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Career &amp; Technical Upskilling</p>
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Experience &amp; Professional Training</h2>
+    </div>
+
+    <div id="experience-list" class="space-y-6"></div>
+
+    <div class="mt-10 pt-8 border-t border-slate-200/80">
+      <h3 class="font-mono text-xs font-semibold uppercase tracking-wider text-slate-500 mb-5">Professional Training &amp; Technical Upskilling</h3>
+      <div id="training-list" class="space-y-6"></div>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section id="projects" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-b border-slate-200/80">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Engineering &amp; Analytics Portfolio</p>
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Selected Projects</h2>
+      </div>
+      <a href="https://github.com/Sneshapandit" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-cobalt-700 hover:text-cobalt-800 inline-flex items-center gap-1">
+        View all repositories on GitHub &rarr;
+      </a>
+    </div>
+
+    <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+  </section>
+
+  <!-- Technical Stack (4 Categorized Cards) -->
+  <section id="skills" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-b border-slate-200/80">
+    <div class="mb-10">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Core Capabilities</p>
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Technical Stack</h2>
+    </div>
+
+    <div id="skills-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+  </section>
+
+  <!-- Education, Publication & Certifications -->
+  <section id="credentials" class="max-w-6xl mx-auto px-5 sm:px-8 py-16">
+    <div class="mb-10">
+      <p class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Academic Background &amp; Credentials</p>
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-slate-900 mt-1">Education, Publication &amp; Certifications</h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="space-y-6">
+        <div id="education-card" class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm"></div>
+        <div id="publication-card" class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm"></div>
+      </div>
+      <div id="certifications-card" class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-600">
+      <div>
+        <span class="font-display font-bold text-slate-900">Snesha Pradip Pandit</span> &bull; Nashik, Maharashtra, India
+      </div>
+      <div class="flex flex-wrap items-center gap-5">
+        <a href="mailto:sneshap15672@gmail.com" class="hover:text-cobalt-700 transition-colors">sneshap15672@gmail.com</a>
+        <a href="https://github.com/Sneshapandit" target="_blank" rel="noopener noreferrer" class="hover:text-cobalt-700 transition-colors">GitHub</a>
+        <a href="https://www.linkedin.com/in/sneshapandit" target="_blank" rel="noopener noreferrer" class="hover:text-cobalt-700 transition-colors">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Hydrate UI from PORTFOLIO_DATA -->
+  <script>
+    (function renderPortfolio() {
+      document.getElementById('hero-summary').textContent = PORTFOLIO_DATA.profile.summary;
+
+      // KPI Strip
+      const kpiGrid = document.getElementById('kpi-grid');
+      kpiGrid.innerHTML = PORTFOLIO_DATA.kpis.map(item => `
+        <div class="bg-white border border-slate-200 rounded-2xl p-5 shadow-sm hover:border-cobalt-300 transition-colors">
+          <div class="font-display font-extrabold text-2xl sm:text-3xl text-cobalt-700">${item.metric}</div>
+          <div class="font-semibold text-sm text-slate-900 mt-1">${item.label}</div>
+          <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">${item.detail}</p>
+        </div>
+      `).join('');
+
+      // Render Experience & Training Helper
+      const renderRoleCard = (item) => `
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 sm:p-7 shadow-sm">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-100">
+            <div>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <h3 class="font-display font-bold text-lg text-slate-900">${item.role}</h3>
+                <span class="text-xs font-mono font-medium px-2.5 py-0.5 rounded-full bg-cobalt-50 text-cobalt-800 border border-cobalt-200">${item.badge}</span>
+              </div>
+              <p class="text-sm font-medium text-slate-600 mt-0.5">${item.organization} &bull; ${item.location}</p>
+            </div>
+            <span class="font-mono text-xs font-semibold text-slate-600 bg-slate-100 px-3 py-1.5 rounded-lg self-start sm:self-auto">${item.period}</span>
+          </div>
+          <ul class="mt-4 space-y-2.5 text-sm text-slate-700 leading-relaxed list-disc pl-5">
+            ${item.bullets.map(b => `<li>${b}</li>`).join('')}
+          </ul>
+          <div class="mt-5 flex flex-wrap gap-1.5">
+            ${item.stack.map(tech => `<span class="text-xs font-mono px-2.5 py-1 rounded-md bg-slate-100 text-slate-700">${tech}</span>`).join('')}
+          </div>
+        </div>
+      `;
+
+      document.getElementById('experience-list').innerHTML = PORTFOLIO_DATA.experience.map(renderRoleCard).join('');
+      document.getElementById('training-list').innerHTML = PORTFOLIO_DATA.training.map(renderRoleCard).join('');
+
+      // Projects Grid
+      const projectsGrid = document.getElementById('projects-grid');
+      projectsGrid.innerHTML = PORTFOLIO_DATA.projects.map(proj => `
+        <article class="bg-white border ${proj.featured ? 'border-cobalt-200 ring-1 ring-cobalt-100' : 'border-slate-200'} rounded-2xl p-6 shadow-sm flex flex-col justify-between hover:border-cobalt-400 transition-colors">
+          <div>
+            <div class="flex items-start justify-between gap-3">
+              <div>
+                <p class="font-mono text-xs font-medium text-cobalt-700">${proj.subtitle}</p>
+                <h3 class="font-display font-bold text-lg text-slate-900 mt-1">${proj.title}</h3>
+              </div>
+              <a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 text-xs font-mono font-semibold text-slate-700 hover:text-cobalt-700 bg-slate-100 hover:bg-cobalt-50 px-2.5 py-1.5 rounded-lg transition-colors">
+                Code &nearr;
+              </a>
+            </div>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">${proj.description}</p>
+            <ul class="mt-3.5 space-y-1.5 text-xs text-slate-700 list-disc pl-4">
+              ${proj.highlights.map(h => `<li>${h}</li>`).join('')}
+            </ul>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex flex-wrap gap-1.5">
+            ${proj.stack.map(tech => `<span class="text-xs font-mono px-2.5 py-1 rounded-md bg-cobalt-50/70 text-cobalt-900 border border-cobalt-100">${tech}</span>`).join('')}
+          </div>
+        </article>
+      `).join('');
+
+      // Skills Grid
+      const skillsGrid = document.getElementById('skills-grid');
+      skillsGrid.innerHTML = PORTFOLIO_DATA.skillGroups.map(group => `
+        <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm">
+          <h3 class="font-display font-bold text-base text-slate-900 pb-3 border-b border-slate-100">${group.category}</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            ${group.skills.map(skill => `<span class="text-xs font-mono font-medium px-3 py-1.5 rounded-lg bg-slate-50 text-slate-800 border border-slate-200/90">${skill}</span>`).join('')}
+          </div>
+        </div>
+      `).join('');
+
+      // Education, Publication & Certifications
+      const edu = PORTFOLIO_DATA.education;
+      document.getElementById('education-card').innerHTML = `
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Education</span>
+        <h3 class="font-display font-bold text-lg text-slate-900 mt-1.5">${edu.degree}</h3>
+        <p class="text-sm text-slate-600 mt-1">${edu.institution}</p>
+        <div class="mt-4 flex flex-wrap items-center gap-3 text-xs font-mono">
+          <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700">${edu.period}</span>
+          <span class="px-2.5 py-1 rounded-md bg-cobalt-50 text-cobalt-800 border border-cobalt-200 font-semibold">CGPA: ${edu.cgpa}</span>
+        </div>
+      `;
+
+      const pub = PORTFOLIO_DATA.publication;
+      document.getElementById('publication-card').innerHTML = `
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Published Research</span>
+        <h3 class="font-display font-bold text-base text-slate-900 mt-1.5">${pub.title}</h3>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">${pub.detail}</p>
+      `;
+
+      document.getElementById('certifications-card').innerHTML = `
+        <span class="font-mono text-xs font-semibold uppercase tracking-wider text-cobalt-700">Verified Certifications</span>
+        <h3 class="font-display font-bold text-lg text-slate-900 mt-1.5 mb-4">Credentials &amp; Training</h3>
+        <ul class="space-y-3">
+          ${PORTFOLIO_DATA.certifications.map(cert => `
+            <li class="flex items-start gap-2.5 text-sm text-slate-700">
+              <span class="w-5 h-5 rounded-full bg-cobalt-50 text-cobalt-700 flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">&#10003;</span>
+              <span>${cert}</span>
+            </li>
+          `).join('')}
+        </ul>
+      `;
+    })();
+  </script>
+</body>
+</html>
