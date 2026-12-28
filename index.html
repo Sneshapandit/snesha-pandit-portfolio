@@ -170,6 +170,19 @@
           featured: true
         },
         {
+          title: "Indian Law Search",
+          subtitle: "Retrieval, Reranking & Measured Evaluation",
+          description: "Search app that takes a situation in everyday words and finds the matching sections across eight Indian Acts. Combines BM25, embeddings and a cross-encoder reranker over 1,916 sections.",
+          highlights: [
+            "Correct section in the top five for 78% of 55 held-out test questions, against 51% for keyword search",
+            "Tests, index build and scoring run automatically with GitHub Actions"
+          ],
+          stack: ["Python", "BM25", "Vector Embeddings", "Cross-Encoder", "Streamlit", "GitHub Actions"],
+          github: "https://github.com/Sneshapandit/indian-law-search",
+          live: "https://indian-law-search.streamlit.app",
+          featured: true
+        },
+        {
           title: "Airline Passenger & Flight Delay Analysis (5.8M+ Flights)",
           subtitle: "End-to-End Data Engineering & BI Pipeline • U.S. DOT Dataset",
           description: "Audited and processed 5,819,079 U.S. DOT flight records, validating 486,165 airport IDs, exporting optimized Apache Parquet and SQLite databases, and delivering a 3-page interactive Power BI reliability scorecard.",
@@ -214,6 +227,7 @@
           ],
           stack: ["Python", "FAISS", "Sentence-Transformers", "Streamlit"],
           github: "https://github.com/Sneshapandit/wikipedia-rag",
+          live: "https://snesha-wikipedia-assistant.streamlit.app",
           featured: false
         },
         {
@@ -644,9 +658,14 @@
                 <p class="font-sans text-xs font-semibold text-cobalt-700">${proj.subtitle}</p>
                 <h3 class="font-display font-bold text-lg text-slate-900 mt-1">${proj.title}</h3>
               </div>
+              <div class="shrink-0 flex flex-wrap justify-end gap-2">
+              ${proj.live ? `<a href="${proj.live}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 text-xs font-sans font-semibold text-white bg-cobalt-700 hover:bg-cobalt-600 px-3 py-1.5 rounded-lg transition-colors">
+                Live demo &nearr;
+              </a>` : ''}
               ${proj.github ? `<a href="${proj.github}" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-flex items-center gap-1 text-xs font-sans font-semibold text-slate-700 hover:text-cobalt-700 bg-slate-100 hover:bg-cobalt-50 px-3 py-1.5 rounded-lg transition-colors">
                 Code &nearr;
               </a>` : ''}
+              </div>
             </div>
             <p class="mt-3 text-sm text-slate-600 leading-relaxed">${proj.description}</p>
             <ul class="mt-3.5 space-y-1.5 text-xs text-slate-700 list-disc pl-4">
