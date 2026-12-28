@@ -221,7 +221,7 @@
           subtitle: "Medical Computer Vision & Transfer Learning",
           description: "Transfer learning pipeline that classifies chest X-rays into five classes, using a fine-tuned ResNet-50 and DenseNet-121 features, with batch prediction and a Streamlit app.",
           highlights: [
-            "Achieved 90% multi-class classification accuracy across thoracic disease categories",
+            "Averaged 91.6% accuracy across five test splits, keeping known copies of an X-ray in one split",
             "Published research paper: 'Next-Generation Diagnosis: Using AI for Early Lung Disease Detection'"
           ],
           stack: ["Python", "TensorFlow", "Scikit-learn", "DenseNet-121", "ResNet-50", "Streamlit"],
@@ -281,7 +281,8 @@
       },
       publication: {
         title: "Next-Generation Diagnosis: Using AI for Early Lung Disease Detection",
-        detail: "Applied DenseNet-121 and ResNet-50 convolutional neural networks for early-stage thoracic disease classification, achieving 90% accuracy."
+        detail: "Applied DenseNet-121 and ResNet-50 convolutional neural networks for early-stage thoracic disease classification. Presented at a national conference in Nashik and published in the Swayamprakash Journal of Research (ISSN 2249-9016), April 2025, pp. 208–212.",
+        link: "https://ges-coengg.org/wp-content/uploads/2025/04/Swayamprakash_126_papers-v2-1.pdf#page=224"
       },
       certifications: [
         "Google Data Analytics Professional Certificate (Google)",
@@ -686,6 +687,7 @@
         <span class="font-sans text-xs font-semibold uppercase tracking-wider text-cobalt-700">Published Research</span>
         <h3 class="font-display font-bold text-base text-slate-900 mt-1.5">${pub.title}</h3>
         <p class="text-sm text-slate-600 mt-2 leading-relaxed">${pub.detail}</p>
+        <a href="${pub.link}" target="_blank" rel="noopener noreferrer" class="mt-3 inline-block text-sm font-semibold text-cobalt-700 hover:text-cobalt-600">Read the paper &nearr;</a>
       `;
 
       document.getElementById('certifications-card').innerHTML = `
