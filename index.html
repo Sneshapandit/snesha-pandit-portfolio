@@ -209,6 +209,20 @@
           featured: true
         },
         {
+          title: "TB X-ray Screening",
+          subtitle: "Medical Imaging • Tested on an Unseen Hospital",
+          description: "Research demo that scores chest X-rays for signs of tuberculosis and marks the areas that raised the score. Trained on X-rays from China and the USA, then tested on a hospital in New Delhi. Not for diagnosis.",
+          highlights: [
+            "AUC of 0.87 on 155 X-rays from the unseen Indian hospital",
+            "Found 23 of 26 TB X-rays and cleared 21 of 26 others, after setting the cut-off on that hospital's own images",
+            "Fixed a scaling fault that made scores between hospitals swing from 0.80 to 0.91"
+          ],
+          stack: ["Python", "ONNX", "DenseNet-121", "Scikit-learn", "OpenCV", "Streamlit"],
+          github: "https://github.com/Sneshapandit/tb-xray-screening",
+          live: "https://tb-xray-screening.streamlit.app",
+          featured: true
+        },
+        {
           title: "Network Anomaly Detection",
           subtitle: "Deep Learning for Network Security • UNSW-NB15 Dataset",
           description: "Autoencoder trained only on normal network traffic that flags unusual activity by its reconstruction error, with a dashboard for checking new traffic files.",
